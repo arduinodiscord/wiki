@@ -1,13 +1,13 @@
 ---
 title: How to Use a Breadboard
-description: A beginner's guide to using solderless breadboards for prototyping electronic circuits, covering terminal strips, power rails, and building your first circuit
+description: A beginner's guide to using solderless breadboards for prototyping electronic circuits, covering terminal strips, power rails, and building your first circuit.
 ---
 
 # How to Use a Breadboard { .text-[#e67e22] }
 
-Related pages: [Maker Boards](./makerboards.md), [Nine Volts](./nineVolts.md), [LED Resistors](./ledResistors.md).
-
 [← Back to Home](../index.md)
+
+Related pages: [Maker Boards](./makerboards.md), [Nine Volts](./nineVolts.md), [LED Resistors](./ledResistors.md).
 
 ## Introduction
 
@@ -61,7 +61,7 @@ Here is a small circuit on a breadboard. The red board you see is the Breadboard
 
 - There is a wire connecting the VCC power rail to the positive, anode leg of an LED.
 - The negative, cathode leg of the LED is connected to a 330Ω resistor.
-- The resistor is then connected to a button.
+- The resistor is then connected to a [button](./buttons.md).
 
 When the button is pushed, it connects the circuit to ground, completing the circuit and turning on the LED.
 

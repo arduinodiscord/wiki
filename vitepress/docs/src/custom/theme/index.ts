@@ -49,7 +49,7 @@ const theme = {
       text: "Hardware Guides",
       collapsible: true,
       items: [
-        { text: "BreadBoards", link: "/hardwareGuides/breadBoard" },
+        { text: "Breadboards", link: "/hardwareGuides/breadBoard" },
         { text: "Buttons", link: "/hardwareGuides/buttons" },
         { text: "Resistors", link: "/hardwareGuides/ledResistors" },
         { text: "Multimeter", link: "/hardwareGuides/multimeter" },
