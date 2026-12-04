@@ -28,32 +28,32 @@ Welcome to the open source wiki for the Arduino Discord server. Here you can fin
 
 <sub>v26.17.1</sub>
 
-This is the source code for the [arduino wiki website](https://wiki.arduinodiscord.cc) documentation site. It is built using [VitePress](https://vitepress.vuejs.org/).
+This is the source code for the [Arduino Discord Wiki](https://wiki.arduinodiscord.cc) documentation site. It is built using [VitePress](https://vitepress.dev/).
 
 ## Development
 
 ### Install dependencies
 
 ```bash
-cd vitepress && yarn
+cd vitepress && npm install
 ```
 
 ### Start dev server
 
 ```bash
-yarn dev
+npm run dev
 ```
 
 ### Build
 
 ```bash
-yarn build
+npm run build
 ```
 
 ### Serve
 
 ```bash
-yarn serve
+npm run serve
 ```
 
 ## Contribute
@@ -66,8 +66,6 @@ Please see the [standards guide](./STANDARDS.md) for all information.
 
 ## Contact
 
-Please join our Discord for updates and any questions.
-
-<!-- [![Discord](https://discord.com/api/guilds/946212245187199026/widget.png?style=banner3)](https://discord.gg/kkXYbVykZX) -->
+Please join our [Discord server](https://discord.gg/syzpPeUjM2) for updates and any questions.
 
 [Top](#arduino-discord-wiki)

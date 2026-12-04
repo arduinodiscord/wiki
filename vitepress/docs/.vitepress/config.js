@@ -6,7 +6,6 @@ export default defineConfig({
     outDir: './.vitepress/dist',
     srcDir: './src/pages',
     cleanUrls: 'with-subfolders',
-    ignoreDeadLinks: true,
  
     /* // Add this section for proper asset handling
     vite: {

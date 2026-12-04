@@ -2,7 +2,7 @@
   "name": "arduino_wiki",
   "version": "26.17.1",
   "description": "Arduino Wiki",
-  "repository": "https://github.com/max-bromberg/arduino-discord-wiki",
+  "repository": "https://github.com/arduinodiscord/wiki",
   "author": "DaOfficialWizard",
   "license": "MIT",
   "private": true,

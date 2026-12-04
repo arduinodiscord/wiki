@@ -2,7 +2,7 @@
 
 # Standards Guide
 
-Listed here are the standards that are used for the EyeTrackVR project. These standards are used to ensure that the project is consistent and easy to understand.
+Listed here are the standards that are used for the Arduino Discord Wiki project. These standards are used to ensure that the project is consistent and easy to understand.
 
 ## Table of Contents
 
