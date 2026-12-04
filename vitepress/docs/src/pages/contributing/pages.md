@@ -29,8 +29,8 @@ For example, if you want to add a page called `my_page.md` to the sidebar, you w
     text: "Getting Started", // The category that will appear in the sidebar
     collapsible: true, // Whether or not the category can be collapsed
     items: [ // The pages in the category
-        { text: "Introduction", link: "/gettingStarted/basicsOfProgramming" },
-        { text: "Buyers Guide", link: "/gettingStarted/arduinobuyersguide" },
+        { text: "Introduction", link: "/getting_started/basics_of_programming" },
+        { text: "Buyers Guide", link: "/getting_started/arduino_buyers_guide" },
         { text: "My Page", link: "/my_folder/my_page" }, // Add this line — subdirectory then filename
     ],
 },

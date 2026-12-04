@@ -7,7 +7,7 @@ description: Guide to using resistors with LEDs — polarity, forward voltage, c
 
 [← Back to Home](../index.md)
 
-Related pages: [Breadboard](./breadBoard.md), [Nine Volts](./nineVolts.md), [Multimeter](./multimeter.md).
+Related pages: [Breadboard](./breadboard.md), [Nine Volts](./nine_volts.md), [Multimeter](./multimeter.md).
 
 *This page is about resistors and LEDs.*
 

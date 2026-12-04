@@ -7,7 +7,7 @@ description: A beginner's guide to voltage divider circuits — how they work, t
 
 [← Back to Home](../index.md)
 
-Related pages: [LED Resistors](./ledResistors.md), [Breadboard](./breadBoard.md), [Multimeter](./multimeter.md), [Logic Levels](./logiclevel.md).
+Related pages: [LED Resistors](./led_resistors.md), [Breadboard](./breadboard.md), [Multimeter](./multimeter.md), [Logic Levels](./logic_level.md).
 
 *This page covers voltage dividers — how they work, the math, and when to use them.*
 

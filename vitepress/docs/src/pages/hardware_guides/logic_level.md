@@ -7,7 +7,7 @@ description: Understand digital logic levels (3.3V vs. 5V), active-high vs. acti
 
 [← Back to Home](../index.md)
 
-Related pages: [Breadboard](./breadBoard.md), [Voltage Dividers](./voltageDividers.md), [Arduino Buyers Guide](../gettingStarted/arduinobuyersguide.md), [Basics of Programming](../gettingStarted/basicsOfProgramming.md).
+Related pages: [Breadboard](./breadboard.md), [Voltage Dividers](./voltage_dividers.md), [Arduino Buyers Guide](../getting_started/arduino_buyers_guide.md), [Basics of Programming](../getting_started/basics_of_programming.md).
 
 ## Introduction
 
@@ -87,7 +87,7 @@ Here are some popular modules you can buy:
 
 ### Most Common Misunderstanding
 
-A frequent mistake is thinking that a simple resistor [voltage divider](./voltageDividers.md) or a unidirectional shifter is always safe for I2C or bidirectional data lines.
+A frequent mistake is thinking that a simple resistor [voltage divider](./voltage_dividers.md) or a unidirectional shifter is always safe for I2C or bidirectional data lines.
 **I2C and some other protocols require bi-directional level shifting** — using a unidirectional shifter can break communication or even damage devices.
 
 ### Common Uses for Logic Level Shifters with Arduino

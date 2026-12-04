@@ -8,20 +8,20 @@ Welcome to the open source wiki for the Arduino Discord server. Here you can fin
 
 |   Popular Pages                                    |
 | :------------------------------------------------- |
-| [Basics of Programming](./vitepress/docs/src/pages/gettingStarted/basicsOfProgramming.md)  |
-| [Breadboard Basics](./vitepress/docs/src/pages/hardwareGuides/breadBoard.md)              |
-| [Button Basics](./vitepress/docs/src/pages/hardwareGuides/buttons.md)                     |
-| [Combining Sketches](./vitepress/docs/src/pages/codeGuides/combiningSketches.md)          |
-| [LED Basics](./vitepress/docs/src/pages/hardwareGuides/ledResistors.md)                   |
-| [Millis and Delays](./vitepress/docs/src/pages/codeGuides/millisVsDelay.md)               |
-| [Multimeter Basics](./vitepress/docs/src/pages/hardwareGuides/multimeter.md)              |
-| [Nine Volt Battery Basics](./vitepress/docs/src/pages/hardwareGuides/nineVolts.md)        |
-| [Logic Levels & Level Shifters](./vitepress/docs/src/pages/hardwareGuides/logiclevel.md)  |
-| [Voltage Dividers](./vitepress/docs/src/pages/hardwareGuides/voltageDividers.md)          |
-| [Maker / Arduino Home Lab Essentials](./vitepress/docs/src/pages/gettingStarted/labsupplys.md)  |
-| [Arduino FAQ page](./vitepress/docs/src/pages/gettingStarted/faq.md)                      |
-| [Arduino buyers guide](./vitepress/docs/src/pages/gettingStarted/arduinobuyersguide.md)   |
-| [Arduino maker board line](./vitepress/docs/src/pages/hardwareGuides/makerboards.md)      |
+| [Basics of Programming](./vitepress/docs/src/pages/getting_started/basics_of_programming.md)  |
+| [Breadboard Basics](./vitepress/docs/src/pages/hardware_guides/breadboard.md)              |
+| [Button Basics](./vitepress/docs/src/pages/hardware_guides/buttons.md)                     |
+| [Combining Sketches](./vitepress/docs/src/pages/code_guides/combining_sketches.md)          |
+| [LED Basics](./vitepress/docs/src/pages/hardware_guides/led_resistors.md)                   |
+| [Millis and Delays](./vitepress/docs/src/pages/code_guides/millis_vs_delay.md)               |
+| [Multimeter Basics](./vitepress/docs/src/pages/hardware_guides/multimeter.md)              |
+| [Nine Volt Battery Basics](./vitepress/docs/src/pages/hardware_guides/nine_volts.md)        |
+| [Logic Levels & Level Shifters](./vitepress/docs/src/pages/hardware_guides/logic_level.md)  |
+| [Voltage Dividers](./vitepress/docs/src/pages/hardware_guides/voltage_dividers.md)          |
+| [Maker / Arduino Home Lab Essentials](./vitepress/docs/src/pages/getting_started/lab_supplies.md)  |
+| [Arduino FAQ page](./vitepress/docs/src/pages/getting_started/faq.md)                      |
+| [Arduino buyers guide](./vitepress/docs/src/pages/getting_started/arduino_buyers_guide.md)   |
+| [Arduino maker board line](./vitepress/docs/src/pages/hardware_guides/maker_boards.md)      |
 
 
 ...

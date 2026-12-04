@@ -7,7 +7,7 @@ description: A guide to using multimeters for diagnosing circuits and electronic
 
 [← Back to Home](../index.md)
 
-Related pages: [Breadboard](./breadBoard.md), [Nine Volts](./nineVolts.md), [LED Resistors](./ledResistors.md).
+Related pages: [Breadboard](./breadboard.md), [Nine Volts](./nine_volts.md), [LED Resistors](./led_resistors.md).
 
 ## What is a Multimeter?
 

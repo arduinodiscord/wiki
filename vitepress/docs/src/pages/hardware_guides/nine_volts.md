@@ -7,7 +7,7 @@ description: Why 9V batteries are a poor choice for powering Arduino projects an
 
 [← Back to Home](../index.md)
 
-Related pages: [Breadboard](./breadBoard.md), [LED Resistors](./ledResistors.md), [Multimeter](./multimeter.md).
+Related pages: [Breadboard](./breadboard.md), [LED Resistors](./led_resistors.md), [Multimeter](./multimeter.md).
 
 Nine volt batteries are not a good choice for powering Arduino projects. Here's why:
 

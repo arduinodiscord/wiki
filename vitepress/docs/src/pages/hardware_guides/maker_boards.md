@@ -7,12 +7,12 @@ description: Comparison of Arduino MKR (Maker) family boards, their specificatio
 
 [← Back to Home](../index.md)
 
-Related pages: [Breadboard](./breadBoard.md), [Nine Volts](./nineVolts.md), [LED Resistors](./ledResistors.md), [Logic Levels](./logiclevel.md).
+Related pages: [Breadboard](./breadboard.md), [Nine Volts](./nine_volts.md), [LED Resistors](./led_resistors.md), [Logic Levels](./logic_level.md).
 
 The Arduino **MKR** (Maker) family is a lineup of compact 32-bit SAMD21 boards built for IoT, battery-powered, and wireless projects.
 
 ::: warning 3.3V Logic Only
-All Arduino MKR boards operate at **3.3V**. Their I/O pins are **not 5V tolerant** — use a [logic level shifter](./logiclevel.md) when connecting 5V components.
+All Arduino MKR boards operate at **3.3V**. Their I/O pins are **not 5V tolerant** — use a [logic level shifter](./logic_level.md) when connecting 5V components.
 :::
 
 <div style="overflow-x: auto;">

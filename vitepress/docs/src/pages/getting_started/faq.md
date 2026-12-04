@@ -73,7 +73,7 @@ Try another cable/port, update drivers, and check Device Manager (Windows) or dm
 
 ### 5. What's the difference between 5V and 3.3V boards? {#5-whats-the-difference-between-5v-and-33v-boards}
 
-5V boards (Arduino Uno, Mega) use 5V logic. Many modern boards (ESP32, some SAMD) use 3.3V logic. Never connect a 5V output directly to a 3.3V input — use a [level shifter](../hardwareGuides/logiclevel.md) or [voltage divider](../hardwareGuides/voltageDividers.md) to avoid damaging components.
+5V boards (Arduino Uno, Mega) use 5V logic. Many modern boards (ESP32, some SAMD) use 3.3V logic. Never connect a 5V output directly to a 3.3V input — use a [level shifter](../hardware_guides/logic_level.md) or [voltage divider](../hardware_guides/voltage_dividers.md) to avoid damaging components.
 
 ---
 
@@ -132,7 +132,7 @@ Determine whether the sensor outputs analog or digital. Use `analogRead()` for a
 Mechanical switches produce noisy transitions when toggled. Debouncing (software delay, state filtering, or hardware RC filtering) prevents multiple triggers from a single press. See the [Arduino Debounce example](https://docs.arduino.cc/built-in-examples/digital/Debounce/) for patterns.
 
 ![Oscilloscope trace showing button bounce signal with multiple transitions](../../assets/images/faq/buttonBounce.png "Oscilloscope trace demonstrating button bounce - showing multiple rapid high/low transitions when a mechanical button is pressed")
-[Go to this page for more info on buttons.](../hardwareGuides/buttons.md)
+[Go to this page for more info on buttons.](../hardware_guides/buttons.md)
 
 ---
 

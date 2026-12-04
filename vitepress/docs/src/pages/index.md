@@ -11,7 +11,7 @@ hero:
   actions:
     - theme: brand
       text: Get Started
-      link: /gettingStarted/basicsOfProgramming
+      link: /getting_started/basics_of_programming
     - theme: alt
       text: View on GitHub
       link: https://github.com/arduinodiscord/wiki

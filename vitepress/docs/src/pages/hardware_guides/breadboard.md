@@ -7,7 +7,7 @@ description: A beginner's guide to using solderless breadboards for prototyping 
 
 [← Back to Home](../index.md)
 
-Related pages: [Maker Boards](./makerboards.md), [Nine Volts](./nineVolts.md), [LED Resistors](./ledResistors.md).
+Related pages: [Maker Boards](./maker_boards.md), [Nine Volts](./nine_volts.md), [LED Resistors](./led_resistors.md).
 
 ## Introduction
 
@@ -47,7 +47,7 @@ It is important to be aware that the power rails on either side are not connecte
 
 If you are working with a development board such as an Arduino, then you can simply pull power from the Arduino's female headers. The Arduino has multiple power and ground pins that you can connect to the power rails or other rows on a breadboard.
 
-See the [9V Battery Basics](./nineVolts.md) page for more information about powering your projects.
+See the [9V Battery Basics](./nine_volts.md) page for more information about powering your projects.
 
 ---
 

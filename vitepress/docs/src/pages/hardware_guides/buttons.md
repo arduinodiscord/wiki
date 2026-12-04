@@ -7,7 +7,7 @@ description: Learn how buttons work with Arduino, how to wire them with pull-dow
 
 [← Back to Home](../index.md)
 
-Related pages: [Breadboards](./breadBoard.md), [Resistors](./ledResistors.md), [FAQ #13: Button Debounce](../gettingStarted/faq.md#13-what-is-debounce-and-why-do-i-need-it-for-buttons).
+Related pages: [Breadboards](./breadboard.md), [Resistors](./led_resistors.md), [FAQ #13: Button Debounce](../getting_started/faq.md#13-what-is-debounce-and-why-do-i-need-it-for-buttons).
 
 ## Button Basics 🔲
 
