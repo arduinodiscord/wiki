@@ -1,12 +1,13 @@
 ---
 title: Basics of Programming
+description: An introduction to programming microcontrollers and getting started with C++ in the Arduino IDE.
 ---
 
-# Basics of Programming {.text-[#e67e22] }
+# Basics of Programming { .text-[#e67e22] }
 
 [← Back to Home](../index.md)
 
-*This page is about the basics of programming*
+*This page is about the basics of programming.*
 
 ## What is Programming?
 
@@ -89,7 +90,7 @@ new 'program'.
 *Machine code* can be programmed using just front panel switches.
 Nothing else!
 
-![Altair 8800 from the Computer History Museum - Wikipedia](https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Altair_8800_at_the_Computer_History_Museum%2C_cropped.jpg/1024px-Altair_8800_at_the_Computer_History_Museum%2C_cropped.jpg "Altair 8800 from the Computer History Museum - Wikipedia")
+![Altair 8800 from the Computer History Museum - Wikipedia](https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Altair_8800_at_the_Computer_History_Museum%2C_cropped.jpg/960px-Altair_8800_at_the_Computer_History_Museum%2C_cropped.jpg "Altair 8800 from the Computer History Museum - Wikipedia")
 
 *Assembler (assembly language)* would require you to use some
 kind of a typewriter - or other keyboard-like device - so
@@ -103,7 +104,7 @@ special instructions on what should be done if your *assumptions were incorrect*
 ### Grateful program
 
 **This is what a simple program might look like, in the**
-***Arduino IDE*** **:**
+***Arduino IDE***:
 
 ```cpp
 // #include <Arduino.h> // optional
@@ -178,7 +179,7 @@ specifics of the 'Arduino Language' as it were.
 
 You can take a look here, for some of the basics of that language:
 
-[Arduino IDE Language Reference](https://www.arduino.cc/reference/en/)
+[Arduino IDE Language Reference](https://docs.arduino.cc/language-reference/)
 
 ## Tools, not Rules
 
@@ -329,7 +330,7 @@ void haha() {
 
 #if 0
 void haha_old_delete_me() { // cruft
-    Serial.println(" TEST abciq "); // weird message
+    Serial.priantln(" TEST abciq "); // weird message
 }
 #endif
 
@@ -344,8 +345,8 @@ void loop() {
 
 *Shows a method for commenting-out code that does not spoil syntax highlighting inside the commented code.*
 
-Note that `Serial.priantln("message");` is deliberately misspelled,
-but still 'compiles clean'. // Note: 'priantln' is intentionally misspelled here for demonstration purposes.
+Note that `Serial.priantln(" TEST abciq ");` is deliberately misspelled,
+but still 'compiles clean'.
 
 *That was a test of the `#if 0` ... `#endif` construct.* &nbsp;&nbsp;
 
@@ -530,7 +531,7 @@ void loop() {
 
 Sure:
 
-```
+```bash
 cpp ./code.cpp > preprocessed-code.cpp
 cat ./preprocessed-code.cpp
 ```
@@ -887,7 +888,7 @@ void loop() {
 
 *That is a good idea.*
 
-&nbsp;&nbsp;&nbsp;&nbsp;**Compress the code - reformat for clarity and simplicity**
+**Compress the code - reformat for clarity and simplicity**
 
 ```cpp
 void setup() {
@@ -913,7 +914,7 @@ This section delves into the nuances of the "Blink with Weight" program. We can 
 
 ## Pseudocode
 
-#### What's pseudocode?
+### What's pseudocode?
 
 *Pseudocode is code you write without obeying real syntax rules;
 it's there for you, and is meant to remind you of something pretty
@@ -1128,6 +1129,8 @@ the `Sketchbook`.  It is found in the menu system, following a
 
 ### Themes
 
+> **Note:** The `theme.txt` instructions below apply to **Arduino IDE 1.x**. Arduino IDE 2.x uses a different (VS Code-based) theming system.
+
 You can have a single theme for the Arduino IDE in a directory
 named 'theme' in your `Sketchbook`.
 
@@ -1143,7 +1146,7 @@ Copy all the files from:
  to a directory named `theme` in your `Sketchbook` folder, and
 modify to suit.
 
-[theme.txt](../../assets/images/basicsOfProgramming/sequoia/theme.txt)
+<a href="/files/sequoia-theme.txt" target="_blank" rel="noopener noreferrer">theme.txt</a>
  has been modified to show possible changes as a quick example.
 
 If you have multiple themes, zip each one up without including
