@@ -70,7 +70,7 @@ const theme = {
   ],
   socialLinks: [
     { icon: "github", link: "https://github.com/arduinodiscord/wiki" },
-    { icon: "discord", link: "https://discord.gg/arduino" },
+    { icon: "discord", link: "https://discord.gg/syzpPeUjM2" },
   ],
 };
 
