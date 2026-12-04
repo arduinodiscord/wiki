@@ -1,11 +1,11 @@
 ---
-layout: page
 title: Millis vs Delay
+description: Learn the difference between millis() and delay() in Arduino and how to write non-blocking timing code.
 ---
 
 # Millis vs Delay { .text-[#e67e22] }
 
-[← Back to Code Guides](./combiningSketches.md)
+[← Back to Home](../index.md)
 
 ## `millis()` vs. `delay()`
 
@@ -93,16 +93,14 @@ These 'serial numbers' are simply a count. They're a count
 of the exact number of *milliseconds* of (real clock) time
 (approximately) since the Arduino was 'started' (powered on).
 
-### Why delay() Blocks Interrupts
+### Why `delay()` Blocks Your Code
 
-`delay()` blocks program execution because it uses a **busy-wait loop**
-that prevents the microcontroller from processing other tasks, including
-interrupts. While `delay()` is running, the Arduino cannot:
+`delay()` pauses your sketch using a **busy-wait loop**, holding execution on that line until the specified time has elapsed. While hardware interrupts (such as the internal timer and incoming serial RX buffering) still run in the background, your main `loop()` code is completely stalled — so while `delay()` is running, your sketch cannot:
 
-- Process timers
-- Handle serial communication
-- Respond to pin changes (interrupts)
-- Run background tasks
+- Poll buttons or check pin states with `digitalRead()`
+- Read sensors or update displays
+- Process incoming serial commands with `Serial.read()`
+- Run other independent timing tasks at the same time
 
 `millis()`, in contrast, does not block. It simply returns the current
 counter value, allowing your code to continue executing and respond to
@@ -161,8 +159,8 @@ This is normal behavior and happens to all Arduino boards. To handle this
 correctly in your code:
 
 ```cpp
-unsigned long previousTime = millis();
-unsigned long interval = 1000; // 1 second
+unsigned long previousTime = 0;
+const unsigned long interval = 1000; // 1 second
 
 void loop() {
   unsigned long currentTime = millis();
@@ -186,7 +184,7 @@ There's no cheating.
 
 So `millis()` isn't a timer—it's a counter; but it counts
 …milliseconds, which happens to involve 'time'. Worse,
-it only upgrades the count when some time has passed (otherwise it'd
+it only updates the count when some time has passed (otherwise it'd
 be like putting that drill on the odometer, to race it forward 30
 thousand miles in just a few minutes of 'bench' time).
 
@@ -244,9 +242,9 @@ It just happens to be a counter that runs on a *timebase*; the
 old clocks had an 'escapement' that prevented them from running
 faster than wanted (which they were prone to do, otherwise).
 
-## Timer vs Counter (yes more rant)
+## Timer vs Counter
 
-When people had stopwatches working pretty good, then they wanted
+When people had stopwatches working pretty well, then they wanted
 to set a very precise time to *'count down to'*. They
 wanted a timer!
 
@@ -275,4 +273,8 @@ could have this new feature:
 The MCU chip does have a peripheral inside it called the
 `counter-timer` which may be behind a lot of this. That's not
 the only way to do things, but is one available mechanism.
+
+---
+
+[← Back to Home](../index.md)
 
