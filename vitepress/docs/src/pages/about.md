@@ -1,5 +1,7 @@
 ---
 layout: page
+title: About
+description: Meet the contributors and philosophy behind the Arduino Discord Wiki.
 ---
 <script setup>
 import {
@@ -11,6 +13,10 @@ import {
 
 import { contributors } from '../static/contributors'
 </script>
+
+<div class="max-w-[1152px] mx-auto px-6 pt-6">
+  <a class="custom-links" href="/">← Back to Home</a>
+</div>
 
 <VPTeamPage>
   <VPTeamPageTitle>
@@ -34,13 +40,17 @@ import { contributors } from '../static/contributors'
   <VPTeamPageSection>
     <template #title>Philosophy</template>
     <template #lead>
-        The <a class="custom-links" href="/gettingStarted/basicsOfProgramming" target="_blank">guides</a> on this website include some of our team's own notes (not all of them are polished) that we disclose for other people to use.<br>
+        The <a class="custom-links" href="/gettingStarted/basicsOfProgramming">guides</a> on this website include some of our team's own notes (not all of them are polished) that we disclose for other people to use.<br>
         <br>
         Here, we hope you may find something useful to you.<br>
         <br>
-        We advocate the <a class="custom-links" href="https://en.wikipedia.org/wiki/Open-source_model" target="_blank">Open Source model</a>.<br>
+        We advocate the <a class="custom-links" href="https://en.wikipedia.org/wiki/Open-source_model" target="_blank" rel="noopener noreferrer">Open Source model</a>.<br>
         <br>
-        This is why we strive to make our work open to other people for consultation, replication and reuse.
+        This is why we strive to make our work open to other people for consultation, replication, and reuse.
     </template>
   </VPTeamPageSection>
 </VPTeamPage>
+
+<div class="max-w-[1152px] mx-auto px-6 pb-12">
+  <a class="custom-links" href="/">← Back to Home</a>
+</div>

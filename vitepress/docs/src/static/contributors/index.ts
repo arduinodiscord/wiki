@@ -24,13 +24,13 @@ export const contributors: IContributors[] = [
         ]
     },
     {
-        name: 'MaderDash',
+        name: 'MakerPact',
         avatar: 'https://avatars.githubusercontent.com/u/32471649?v=4',
         title: 'Moderator',
         links: [
             {
                 icon: 'github',
-                link: 'https://github.com/MaderDash'
+                link: 'https://github.com/MakerPact'
             },
         ]
     },
@@ -59,7 +59,7 @@ export const contributors: IContributors[] = [
     {
         name: 'wa1tnr',
         avatar: 'https://avatars.githubusercontent.com/u/29209552?v=4',
-        title: 'Knowledgable Contributor',
+        title: 'Knowledgeable Contributor',
         links: [
             {
                 icon: 'github',
