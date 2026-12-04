@@ -1,5 +1,4 @@
 ---
-layout: page
 title: Combining Sketches
 description: Learn how to identify and combine the different parts of multiple Arduino sketches into one working project.
 ---
@@ -27,7 +26,7 @@ Arduino basic sketches have sections:
 Let's look at each of these sections in more detail.
 :::
 
-## Block comments
+## Block Comments
 
 These can appear anywhere in the code. You will see them appear the most at the top with the author, description, etc.
 
@@ -45,7 +44,7 @@ They can be used to temporarily disable code. This is useful when you are testin
 
 The block comments start with `/*` and end with `*/`.
 
-## Single line comments
+## Single-Line Comments
 
 A single line comment starts with `//` and ends at the end of the line.
 
@@ -57,7 +56,7 @@ A single line comment starts with `//` and ends at the end of the line.
 
 When combining sketches, you can ignore the comment lines and comment blocks, if you want, as Arduino code ignores these.
 
-## Libraries Include Section
+## Library Include Section
 
 This section appears at the very top of the sketch.
 
@@ -111,8 +110,8 @@ A variable that is declared above `setup()` may or may not change value over tim
 
 ```cpp
 int led_counter = 10;     // this is a global variable
-int led_counter;          // with no initial value
-Servo myservo(servo_pin); // this is a global object
+int button_state;         // with no initial value
+Servo myservo;            // this is a global object
 ```
 
 ## Functions
@@ -157,7 +156,7 @@ void setup() {
     Serial.begin(9600);       // start serial port
     pinMode(led_pin, OUTPUT); // set LED pin to output
     pinMode(2, INPUT);        // set switch pin to input
-    servo.attach(servo_pin);  // attach servo to servo pin
+    myservo.attach(servo_pin); // attach servo to servo pin
 }
 ```
 
@@ -179,6 +178,8 @@ void loop() {
     }
 }
 ```
+
+## Walkthrough: Combining Two Sketches
 
 In this lesson on combining sketches, we will be using two sketches from the examples for two libraries.
 
@@ -208,59 +209,59 @@ In each file there is a large comments block. To tidy up, we will remove them. T
 
 This gives us the two files in a form that is a little easier to work on:
 
-![image](../../assets/images/CombiningSketches/sidebyside2.png)
+![Two example sketches side by side with top comment blocks removed](../../assets/images/CombiningSketches/sidebyside2.png)
 
 First up, we copy the library load section:
 
-![image](../../assets/images/CombiningSketches/sidebyside3.png)
+![Highlighting the library include section in the right-hand sketch](../../assets/images/CombiningSketches/sidebyside3.png)
 
 This is the section copied from the right file to the left file:
 
-![image](../../assets/images/CombiningSketches/sidebyside4.png)
+![Library include section pasted into the left-hand combined sketch](../../assets/images/CombiningSketches/sidebyside4.png)
 
 The next section is the Definition Section.
 
 In these particular files, there are definitions in only one file. We copy from the right side to the left side sketch.
 Check that there are no definitions with the same names and/or different values.
 
-![image](../../assets/images/CombiningSketches/sidebyside5.png)
+![Highlighting the #define directives in the right-hand sketch](../../assets/images/CombiningSketches/sidebyside5.png)
 
 This is the section copied from the right file to the left file:
 
-![image](../../assets/images/CombiningSketches/sidebyside6.png)
+![Definition directives pasted into the left-hand combined sketch](../../assets/images/CombiningSketches/sidebyside6.png)
 
 Next is the Global Variables Section:
 
-![image](../../assets/images/CombiningSketches/sidebyside7.png)
+![Highlighting the global variables and objects in the right-hand sketch](../../assets/images/CombiningSketches/sidebyside7.png)
 
 Copy the variables and library initializer values.
 Again check that there are no variables with the same names and/or different values.
 
 This is the section copied from the right file to the left file:
 
-![image](../../assets/images/CombiningSketches/sidebyside8.png)
+![Global variables and library initializers pasted into the left-hand combined sketch](../../assets/images/CombiningSketches/sidebyside8.png)
 
 Next section is the Setup:
 
-![image](../../assets/images/CombiningSketches/sidebyside9.png)
+![Highlighting the contents of setup() in the right-hand sketch](../../assets/images/CombiningSketches/sidebyside9.png)
 
 **Note:** The contents of the Setup are copied, but **not** the:
 
-![image](../../assets/images/CombiningSketches/nosetup.png)
+![Do not copy the void setup() opening line](../../assets/images/CombiningSketches/nosetup.png)
 
 Or the:
 
-![image](../../assets/images/CombiningSketches/nobracket.png)
+![Do not copy the closing curly brace of setup()](../../assets/images/CombiningSketches/nobracket.png)
 
 at the end.
 
 This is the section copied from the right file to the left file:
 
-![image](../../assets/images/CombiningSketches/sidebyside10.png)
+![Setup contents merged inside the left-hand sketch setup() function](../../assets/images/CombiningSketches/sidebyside10.png)
 
 Next is the loop:
 
-![image](../../assets/images/CombiningSketches/sidebyside11.png)
+![Highlighting the contents of loop() in the right-hand sketch](../../assets/images/CombiningSketches/sidebyside11.png)
 
 > **Note**: Copy the contents of the `loop()` function but **not** the `void loop()` declaration or the final closing brace.
 
@@ -274,7 +275,7 @@ Or the closing brace:
 }
 ```
 
-![image](../../assets/images/CombiningSketches/sidebyside12.png)
+![Loop contents merged inside the left-hand combined sketch](../../assets/images/CombiningSketches/sidebyside12.png)
 
 The two sketches are combined.
 
