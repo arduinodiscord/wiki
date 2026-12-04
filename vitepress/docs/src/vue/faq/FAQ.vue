@@ -25,4 +25,4 @@ import { faq } from '../../static/faq'
             </template>
         </Accordion>
     </div>
-</template>
+</template> 

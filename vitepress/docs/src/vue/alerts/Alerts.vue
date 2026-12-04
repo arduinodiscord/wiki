@@ -16,4 +16,4 @@ const props = defineProps(['options']);
             <slot name="content" />
         </p>
     </div>
-</template>
+</template> 

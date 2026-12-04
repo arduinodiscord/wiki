@@ -25,4 +25,4 @@ export interface IFAQ {
     answer: string,
     hyper_link: string,
     link_description: string
-}
+} 

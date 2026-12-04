@@ -5,9 +5,9 @@ description: A beginner's guide to voltage divider circuits — how they work, t
 
 # Voltage Dividers { .text-[#e67e22] }
 
-Related pages: [LED Resistors](./ledResistors.md), [Breadboard](./breadBoard.md), [Multimeter](./multimeter.md).
-
 [← Back to Home](../index.md)
+
+Related pages: [LED Resistors](./led_resistors.md), [Breadboard](./breadboard.md), [Multimeter](./multimeter.md), [Logic Levels](./logic_level.md).
 
 *This page covers voltage dividers — how they work, the math, and when to use them.*
 
@@ -31,14 +31,16 @@ They are one of the most fundamental circuits in electronics.
 
 A basic voltage divider looks like this:
 
-```
-        +---[R1]---+
-        |          |
-       [V1]       Vout ──► to load or meter
-        |          |
-        +---[R2]---+
-        |
-       GND
+```text
+        V1 (+)
+         │
+       [ R1 ]
+         │
+         ├───► Vout (to load or meter)
+         │
+       [ R2 ]
+         │
+        GND
 ```
 
 - **V1** is your input voltage (e.g., battery or power supply)
@@ -98,11 +100,14 @@ You won't always find the exact resistor values you need. Here are common combin
 
 ### Reading a Higher Voltage
 
-Arduino analog inputs expect 0–5V. To read a 12V battery:
+Arduino analog inputs expect 0–5V. To read a 12V source:
 
 1. Choose R1 = 10 kΩ and R2 = 5.6 kΩ
-2. Vout = 12 × 5600 / (10000 + 5600) = **4.31V** (safe for Arduino)
-3. In your code, multiply the reading back up: `batteryVoltage = analogRead(A0) * (12.0 / 4.31) / 1023.0 * 5.0`
+2. Vout = 12 × 5600 / (10000 + 5600) = **4.31V** (safe for a 5V Arduino)
+3. In your code, multiply the reading back up using the exact resistor ratio:
+   `voltage = analogRead(A0) * (5.0 / 1023.0) * ((10000.0 + 5600.0) / 5600.0);`
+
+> **Safety Note:** Always size your divider for the **maximum** voltage it could ever see. A charging 12V lead-acid or car battery can reach ~14.4V, which would push a `10 kΩ / 5.6 kΩ` divider to `5.17V` (above 5V). Using `R1 = 10 kΩ` and `R2 = 4.7 kΩ` keeps `Vout` safely under 5V all the way up to ~15.6V.
 
 ### Scaling a Sensor Output
 
@@ -121,8 +126,8 @@ Many sensors output 0–10V but your Arduino only reads 0–5V. A voltage divide
 
 ## Online Calculator
 
-Need to find the right resistors fast? Try the [Digikey Voltage Divider Calculator](https://www.digikey.com/en/resources/conversion-calculators/conversion-calculator-voltage-divider). Plug in your values and it gives you standard resistor combinations instantly.
+Need to find the right resistors fast? Try the [DigiKey Voltage Divider Calculator](https://www.digikey.com/en/resources/conversion-calculators/conversion-calculator-voltage-divider). Plug in your values and it gives you standard resistor combinations instantly.
 
 ---
 
-[← Back to Home](../index.md)
+[← Back to Home](../index.md) 

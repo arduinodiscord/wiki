@@ -3,11 +3,11 @@ title: LED Resistors
 description: Guide to using resistors with LEDs — polarity, forward voltage, current limiting, and Ohm's law calculations.
 ---
 
-# Resistors
-
-Related pages: [Breadboard](./breadBoard.md), [Nine Volts](./nineVolts.md), [Multimeter](./multimeter.md).
+# LED Resistors { .text-[#e67e22] }
 
 [← Back to Home](../index.md)
+
+Related pages: [Breadboard](./breadboard.md), [Nine Volts](./nine_volts.md), [Multimeter](./multimeter.md).
 
 *This page is about resistors and LEDs.*
 
@@ -15,7 +15,9 @@ Related pages: [Breadboard](./breadBoard.md), [Nine Volts](./nineVolts.md), [Mul
 
 Diodes are devices that let electricity flow only in one direction. LEDs work the same way, as they are also diodes.
 
-> ⚠️ **LED Polarity Warning**: LEDs are diodes and only conduct electricity in one direction. Applying reverse polarity (connecting the LED backwards) can instantly destroy the LED. Always ensure the longer leg (anode/positive) connects to the power side and the shorter leg (cathode/negative) connects to ground. Reversing the polarity can cause immediate failure.
+::: warning LED Polarity
+LEDs are diodes and only conduct electricity in one direction. Always ensure the longer leg (anode/positive) connects toward the power side and the shorter leg (cathode/negative) connects toward ground. At 3.3V–5V with a resistor, a backwards LED usually just won't light up, but reverse voltages above an LED's reverse breakdown rating (typically ~5V) can permanently damage it.
+:::
 
 An LED should receive 20 mA or less. Although it may try to pass the full current, doing so will cause damage to the LED, shorten its performance efficiency, or damage the Arduino pin.
 
@@ -57,15 +59,13 @@ Identifying LED polarity is crucial for proper operation:
 - **Shorter leg = Cathode (Negative, connects to ground)**
 - **Flat edge on LED housing = Cathode side**
 
-> **Note**: A polarity reference diagram image (`ledPolarity.png`) was referenced here but is not yet present in the assets directory. Ensure the file is added to `../../assets/images/forwardVoltage/` to display the visual guide.
-
 ---
 
 ## LED Color Matters
 
 Each LED has a *forward voltage* — the required voltage level that the LED needs before it starts conducting current.
 
-Below is a chart of the common colors with their forward voltage requirements. If you can find a data sheet for your LED, it is best to go by that.
+Below is a chart of the common colors with their forward voltage requirements. If you can find a datasheet for your LED, it is best to go by that.
 If not, the chart will assist you in your resistor math.
 
 ![LED color chart](../../assets/images/forwardVoltage/forwardVoltage.png "LED color chart")
@@ -85,9 +85,9 @@ If you have a supply voltage of 5 V and a red LED, we will say the forward volta
 >
 > **5 V − 2 V = 3 V**
 >
-> Then: **3 V / 0.02 A = 150**
+> Then: **3 V / 0.02 A = 150 Ω**
 >
-> A **150 ohm resistor** is needed.
+> A **150 Ω resistor** is needed.
 
 This is required so the LED will not burn out faster than expected, and so we do not damage the Arduino or other components in the circuit.
 
@@ -95,14 +95,14 @@ This is required so the LED will not burn out faster than expected, and so we do
 
 ![Ohm's law calculation showing resistance value determination](../../assets/images/forwardVoltage/resistance.png "Mathematical calculation using Ohm's law to determine the correct resistor value for LED current limiting")
 
-As you can see, the perfect resistor value would be 150 Ohms. If you don't have a resistor of the calculated value, you can use the next size larger than it.
+As you can see, the perfect resistor value would be 150 Ω. If you don't have a resistor of the calculated value, you can use the next size larger than it.
 
 > **Note on Resistor Values**: Standard resistors come in specific value series (E12 or E24). The E12 series includes values like 10, 12, 15, 18, 22, 27, 33, 39, 47, 56, 68, 82 (multiplied by powers of 10). The E24 series provides even finer tolerance values. "Next size larger" refers to the next value in these standard series, not just the next integer. For example, after 150 Ω, the next E12 size is 180 Ω, and the next E24 size is 160 Ω.
 >
-> **Note**: Two 220 ohm resistors in series can make a 440 ohm resistor.
+> **Note**: Two 220 Ω resistors in series can make a 440 Ω resistor.
 >
 > **Note**: There is also a [resistor calculator](https://ohmslawcalculator.com/led-resistor-calculator "Resistor online calculator") you can use if you have the data for your LED.
 
 ---
 
-[← Back to Home](../index.md)
+[← Back to Home](../index.md) 

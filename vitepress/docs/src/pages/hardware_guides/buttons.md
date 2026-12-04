@@ -1,11 +1,13 @@
 ---
-title: Basic Guide To Buttons
+title: Basic Guide to Buttons
 description: Learn how buttons work with Arduino, how to wire them with pull-down resistors, and how to read button states in code.
 ---
 
-# Basic Guide To Buttons { .text-[#e67e22] }
+# Basic Guide to Buttons { .text-[#e67e22] }
 
 [← Back to Home](../index.md)
+
+Related pages: [Breadboards](./breadboard.md), [Resistors](./led_resistors.md), [FAQ #13: Button Debounce](../getting_started/faq.md#13-what-is-debounce-and-why-do-i-need-it-for-buttons).
 
 ## Button Basics 🔲
 
@@ -30,9 +32,9 @@ When we use a button with a microcontroller, there are a few challenges to deal 
 
 Using this wiring, the resistor is said to be a "pull-down" resistor. This simply means that the resistor is pulling the Arduino pin to GND when the button is NOT pressed.
 
-|                             EXAMPLE A                              |                                  EXAMPLE B                                   |                                  EXAMPLE C                                  | EXAMPLE D                                                                       |
-| :----------------------------------------------------------------: | :--------------------------------------------------------------------------: | :-------------------------------------------------------------------------: | ------------------------------------------------------------------------------- |
-| ![button](../../assets/images/buttons/button-1A.png "Example A - Side-A connected to Arduino pin") | ![button](../../assets/images/buttons/button-1B.png "Example B - Side-B connected to VCC") | ![button](../../assets/images/buttons/button-1C.png "Example C - Side-A connected to resistor") | ![button](../../assets/images/buttons/button-1D.png "Example D - Resistor connected to ground") |
+|                                           EXAMPLE A                                           |                                        EXAMPLE B                                        |                                         EXAMPLE C                                         |                                         EXAMPLE D                                         |
+| :-------------------------------------------------------------------------------------------: | :-------------------------------------------------------------------------------------: | :---------------------------------------------------------------------------------------: | :---------------------------------------------------------------------------------------: |
+| ![Example A: Side-A connected to Arduino pin](../../assets/images/buttons/button-1A.png "Example A - Side-A connected to Arduino pin") | ![Example B: Side-B connected to VCC](../../assets/images/buttons/button-1B.png "Example B - Side-B connected to VCC") | ![Example C: Side-A connected to resistor](../../assets/images/buttons/button-1C.png "Example C - Side-A connected to resistor") | ![Example D: Resistor connected to ground](../../assets/images/buttons/button-1D.png "Example D - Resistor connected to ground") |
 
 When you first start working with buttons, it's best to select two pins that are diagonal from each other. Until you understand how a button is oriented, this is the easiest way of making sure you wire it correctly. There is some test code below that will test if you have the button wired correctly and that it's functioning.
 
@@ -55,6 +57,8 @@ void loop() {
     } else {
         Serial.println("\n\n\n\n\n\nButton is NOT pressed");
     }
+
+    delay(200);
 }
 ```
 
@@ -62,9 +66,11 @@ If your serial monitor does NOT respond correctly, you most likely have a wiring
 
 ---
 
-## **WARNING** ⚠️
-
+::: danger WARNING
 If the LEDs on the Arduino board turn OFF every time you press the button, or if when you CONNECT the button you have a short, do not operate the Arduino in this case. Pull all of the wires from the Arduino so none are connected other than the USB. If the LED lights up again, then you need to rewire the button.
+:::
+
+## Button Schematic
 
 If you look at a diagram, a button is represented by a broken line. In the image below, you can see what the same wiring diagram looks like in a schematic example.
 
@@ -76,4 +82,4 @@ If you look at a diagram, a button is represented by a broken line. In the image
 
 ---
 
-[← Back to Home](../index.md)
+[← Back to Home](../index.md) 

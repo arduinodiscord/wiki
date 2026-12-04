@@ -5,9 +5,9 @@ description: Why 9V batteries are a poor choice for powering Arduino projects an
 
 # Nine Volt Battery Basics { .text-[#e67e22] }
 
-Related pages: [Breadboard](./breadBoard.md), [LED Resistors](./ledResistors.md), [Multimeter](./multimeter.md).
-
 [← Back to Home](../index.md)
+
+Related pages: [Breadboard](./breadboard.md), [LED Resistors](./led_resistors.md), [Multimeter](./multimeter.md).
 
 Nine volt batteries are not a good choice for powering Arduino projects. Here's why:
 
@@ -21,12 +21,14 @@ This is one of the main reasons why you shouldn't use a 9V battery, but not the 
 
 A normal alkaline 9V battery only has a theoretical capacity of 550 mAh. However, this is measured under very low current draw conditions. Under realistic Arduino usage, you only get to use about 425 mAh if you draw 50 mA due to voltage drop and internal resistance.
 
-> ⚠️ **Important Note on the 7-Hour Estimate**: This 7-hour estimate is **theoretical** and assumes ideal conditions with only 50 mA draw. In real-world use with Arduino projects, the actual runtime is much shorter due to:
-> - **Voltage drop**: As the battery discharges, voltage drops below the Arduino's minimum requirement (~7 V)
-> - **Internal resistance**: 9V batteries have high internal resistance, limiting current delivery
-> - **Non-linear discharge curve**: Capacity drops significantly as current draw increases
-
 An Arduino Uno itself draws 50 mA with nothing connected to it. This means you would only get a maximum of 7 hours out of it (an Uno needs a minimum of 7 V). If you add just 3 LEDs, you are now drawing over 100 mA, which would lower your battery life down to about 2.5 hours.
+
+::: warning Important Note on the 7-Hour Estimate
+This 7-hour estimate is **theoretical** and assumes ideal conditions with only 50 mA draw. In real-world use with Arduino projects, actual runtime is often even shorter due to:
+- **Voltage drop**: As the battery discharges, voltage drops below the Arduino's minimum VIN requirement (~7 V)
+- **Internal resistance**: 9V batteries have high internal resistance, limiting current delivery
+- **Non-linear discharge curve**: Usable capacity drops significantly as current draw increases
+:::
 
 ![9V battery discharge rate chart showing capacity vs current draw](../../assets/images/nineVolts/9vdiscargrate.png "Chart showing how 9V battery capacity decreases with higher current draw")
 
@@ -50,10 +52,13 @@ They are **not** designed for circuits needing sustained current because:
 
 | Power Source | Voltage | Capacity | Best For |
 |--------------|---------|----------|----------|
-| **AA/AAA Batteries (2–4 in series)** | 3V–6V | 2000–3000 mAh | Most Arduino projects |
-| **Lithium-Ion** | 3.7V or series | 2000–3500 mAh | Sustained high current |
-| **USB Power Bank** | 5V | 5000–20000+ mAh | Always-on projects |
+| **6× AA Batteries in series** | ~9V (use `VIN` / barrel jack) | 2000–3000 mAh | Drop-in replacement for a 9V block with 4–5× the runtime |
+| **4× NiMH Rechargeable AA** | ~4.8V (regulated/5V-safe) | 2000–2500 mAh | Compact 5V projects (avoid 4× alkaline AAs on the 5V pin — 6V exceeds its 5.5V max) |
+| **Lithium-Ion (18650 / LiPo + regulator)** | 3.7V per cell (or 2S 7.4V) | 2000–3500 mAh | Sustained high current and rechargeable portable builds |
+| **USB Power Bank** | 5V (via USB port) | 5000–20000+ mAh | Portable projects *(note: some power banks auto-shutoff at low Arduino current draw)* |
 
-**Recommendation**: For projects needing more than 7 hours of runtime, use AA/AAA batteries in series or a lithium-ion pack with proper voltage regulation.
+**Recommendation**: For projects needing reliable battery runtime, use a 6× AA holder into `VIN`/barrel jack, a regulated Li-ion/LiPo pack, or a USB power bank that supports low-current loads.
 
-[← Back to Home](../index.md)
+---
+
+[← Back to Home](../index.md) 

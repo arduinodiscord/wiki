@@ -124,4 +124,4 @@ export const faq: IFAQ[] = [
         hyper_link: "",
         link_description: ""
     }
-]
+] 

@@ -18,4 +18,4 @@ const CustomTheme = {
     ...ThemeSettings
 }
 
-export default CustomTheme
+export default CustomTheme 

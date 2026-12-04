@@ -2,25 +2,19 @@ import type { IDevRoadMap } from '../types/interfaces'
 
 const Completed: IDevRoadMap = {
     state: true,
-    object: [
-        { label: '' },
-    ]
+    object: []
 }
 
 const InProgress: IDevRoadMap = {
     state: false,
-    object: [
-        { label: '' },
-    ]
+    object: []
 }
 
 
 const Planned: IDevRoadMap = {
     state: false,
-    object: [
-        { label: '' },
-    ]
+    object: []
 }
 
 
-export { InProgress, Completed, Planned }
+export { InProgress, Completed, Planned } 

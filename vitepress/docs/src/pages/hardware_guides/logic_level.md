@@ -1,8 +1,13 @@
+---
+title: Logic Levels
+description: Understand digital logic levels (3.3V vs. 5V), active-high vs. active-low signals, and how to use bi-directional logic level shifters with Arduino.
+---
+
 # What are Logic Levels { .text-[#e67e22] }
 
-Related pages: [Breadboard](./breadBoard.md), [Arduino Buyers Guide](../gettingStarted/arduinobuyersguide.md), [Basics of Programming](../gettingStarted/basicsOfProgramming.md).
-
 [← Back to Home](../index.md)
+
+Related pages: [Breadboard](./breadboard.md), [Voltage Dividers](./voltage_dividers.md), [Arduino Buyers Guide](../getting_started/arduino_buyers_guide.md), [Basics of Programming](../getting_started/basics_of_programming.md).
 
 ## Introduction
 
@@ -29,12 +34,12 @@ The use of either the higher or the lower voltage level to represent a logic sta
 
 ### Arduino Logic Levels for a 5V MCU
 
-If the voltage is between 1.2V and 3.8V, the Arduino will behave unpredictably and can randomly read as either high or low.
+If a digital input voltage falls in the uncertain zone between the LOW and HIGH thresholds, the Arduino will behave unpredictably and can randomly read as either HIGH or LOW.
 
-![Circuit simulation showing logic level thresholds and uncertain voltage range](../../assets/images/logiclevel/circuitjslogic.jpg "CircuitJS simulation demonstrating Arduino logic level thresholds and the uncertain voltage range between 1.2V and 3.8V")
+![Circuit simulation showing logic level thresholds and uncertain voltage range](../../assets/images/logiclevel/circuitjslogic.jpg "CircuitJS simulation demonstrating Arduino logic level thresholds and the uncertain voltage range")
 
 ::: info NOTE
-If the voltage is between 1.2V and 3.8V, the Arduino may fluctuate between HIGH and LOW.
+On a 5V ATmega328P (Arduino Uno/Nano/Mega), the datasheet guarantees **LOW at ≤ 1.5V** (`0.3 × Vcc`) and **HIGH at ≥ 3.0V** (`0.6 × Vcc`). Voltages between **1.5V and 3.0V** are undefined and may fluctuate between HIGH and LOW.
 :::
 
 ## Bi-directional Logic Level Shifters
@@ -73,7 +78,7 @@ Here are some popular modules you can buy:
 
 - **BSS138-based 4-channel bi-directional shifter**
    [Amazon US](https://www.amazon.com/s?k=logic+level+shifter+bss138)
-- **TXB0108 8-channel bi-directional shifter**
+- **TXB0108 8-channel bi-directional shifter** *(best for push-pull signals like SPI/UART — for open-drain I2C, use a BSS138 or TXS0108E instead)*
    [Amazon US](https://www.amazon.com/s?k=txb0108)
 - **74LVC245 8-channel shifter**
    [Amazon US](https://www.amazon.com/s?k=74lvc245)
@@ -82,7 +87,7 @@ Here are some popular modules you can buy:
 
 ### Most Common Misunderstanding
 
-A frequent mistake is thinking that a simple resistor voltage divider or a unidirectional shifter is always safe for I2C or bidirectional data lines.
+A frequent mistake is thinking that a simple resistor [voltage divider](./voltage_dividers.md) or a unidirectional shifter is always safe for I2C or bidirectional data lines.
 **I2C and some other protocols require bi-directional level shifting** — using a unidirectional shifter can break communication or even damage devices.
 
 ### Common Uses for Logic Level Shifters with Arduino
@@ -96,8 +101,9 @@ A frequent mistake is thinking that a simple resistor voltage divider or a unidi
 
 ## See Also
 
-- [Official Arduino Documentation on Logic Levels](https://www.arduino.cc/en/Tutorial/Fundamentals/LogicLevels)
-- [SparkFun Guide: Logic Level Shifting](https://learn.sparkfun.com/tutorials/logic-levels/all)
+- [Official Arduino Documentation on Digital Pins](https://docs.arduino.cc/learn/microcontrollers/digital-pins/)
+- [SparkFun Guide: Logic Levels](https://learn.sparkfun.com/tutorials/logic-levels/all)
+- [SparkFun Guide: Bi-Directional Logic Level Converter](https://learn.sparkfun.com/tutorials/bi-directional-logic-level-converter-hookup-guide/all)
 
 ## Summary
 
@@ -105,4 +111,4 @@ Logic level shifters are essential for safely connecting devices that use differ
 
 ---
 
-[← Back to Home](../index.md)
+[← Back to Home](../index.md) 

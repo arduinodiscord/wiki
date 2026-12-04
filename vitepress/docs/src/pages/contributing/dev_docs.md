@@ -1,14 +1,21 @@
-# Development Documentation for the Arduino Discord wiki Site {.text-[#e67e22] }
+---
+title: Contributing
+description: Developer documentation for setting up, running, and contributing to the Arduino Discord Wiki.
+---
 
-This is the documentation for the Arduino Discord wiki site. It is built using [VitePress](https://vitepress.dev/).
+# Development Documentation for the Arduino Discord Wiki Site { .text-[#e67e22] }
+
+[← Back to Home](../index.md)
+
+This is the documentation for the Arduino Discord Wiki site. It is built using [VitePress](https://vitepress.dev/).
 
 ## Getting Started
 
 ### Prerequisites
 
-- [Node.js](https://nodejs.org/en/) (v14.15.4 or higher)
+- [Node.js](https://nodejs.org/en/) (v18 LTS or higher)
 - [Git](https://git-scm.com/) (v2.30.1 or higher)
-- [VSCode](https://code.visualstudio.com/) (v1.56.2 or higher)
+- [VS Code](https://code.visualstudio.com/) (optional, recommended editor)
 
 ### Installation
 
@@ -24,16 +31,16 @@ This is the documentation for the Arduino Discord wiki site. It is built using [
     cd vitepress
     ```
 
-3. Install Yarn packages
+3. Install dependencies
 
     ```sh
-    yarn
+    npm install
     ```
 
-4. Start the dev server
+4. Start the dev server (or run `npm run build` to verify a production build)
 
     ```sh
-    yarn dev
+    npm run dev
     ```
 
 5. Open the site in your browser
@@ -52,13 +59,17 @@ If you wish to just add or edit a page, you can skip to [this](/contributing/pag
 #### Standards
 
 - All documentation should be written in Markdown or Vue components.
-- All file names use snake_case with only lowercase letters.
+- All file names use `snake_case` with only lowercase letters.
 - Do not make naming changes to the `vitepress` folder.
 - Do not make major changes to the `vitepress` folder structure without prior consultation of team members.
-- For Vue components, follow the [Vue3 docs](https://vuejs.org/guide/introduction.html).
+- For Vue components, follow the [Vue 3 docs](https://vuejs.org/guide/introduction.html).
 
-### Project Specific Documentation
+### Project-Specific Documentation
 
 ::: tip Coming Soon
 This section is currently under construction.
 :::
+
+---
+
+[← Back to Home](../index.md) 
