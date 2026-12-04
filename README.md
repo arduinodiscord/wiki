@@ -26,7 +26,7 @@ Welcome to the open source wiki for the Arduino Discord server. Here you can fin
 
 ...
 
-<sub>v26.17.1</sub>
+<sub>v2026.12.4</sub>
 
 This is the source code for the [Arduino Discord Wiki](https://wiki.arduinodiscord.cc) documentation site. It is built using [VitePress](https://vitepress.dev/).
 

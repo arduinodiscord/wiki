@@ -127,4 +127,4 @@
 ### 🐛 Bug Fixes
 
 * image links ([7de2732](https://github.com/ZanzyTHEbar/arduino-discord-wiki/commit/7de273245fc41db9935f66713f4f63bafabbd3ec))
-* logo ([e76f361](https://github.com/ZanzyTHEbar/arduino-discord-wiki/commit/e76f361ce9e847dec7d0e8bfc3b34e3cd02ac780))
+* logo ([e76f361](https://github.com/ZanzyTHEbar/arduino-discord-wiki/commit/e76f361ce9e847dec7d0e8bfc3b34e3cd02ac780)) 

@@ -105,4 +105,4 @@ As you can see, the perfect resistor value would be 150 Ω. If you don't have a 
 
 ---
 
-[← Back to Home](../index.md)
+[← Back to Home](../index.md) 

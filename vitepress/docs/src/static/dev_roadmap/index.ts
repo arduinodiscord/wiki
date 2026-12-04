@@ -17,4 +17,4 @@ const Planned: IDevRoadMap = {
 }
 
 
-export { InProgress, Completed, Planned }
+export { InProgress, Completed, Planned } 

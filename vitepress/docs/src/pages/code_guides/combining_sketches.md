@@ -293,4 +293,4 @@ In this case, using the LCD to display the temperature and humidity readings.
 
 ---
 
-[← Back to Home](../index.md)
+[← Back to Home](../index.md) 

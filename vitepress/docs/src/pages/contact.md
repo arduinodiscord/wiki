@@ -14,4 +14,4 @@ description: Join the Arduino Discord server for updates and questions.
 
 ---
 
-[← Back to Home](./index.md)
+[← Back to Home](./index.md) 

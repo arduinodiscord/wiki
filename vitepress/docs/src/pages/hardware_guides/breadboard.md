@@ -73,4 +73,4 @@ Some larger breadboards will often isolate one half of the breadboard's power ra
 
 ---
 
-[← Back to Home](../index.md)
+[← Back to Home](../index.md) 

@@ -53,4 +53,4 @@ import { contributors } from '../static/contributors'
 
 <div class="max-w-[1152px] mx-auto px-6 pb-12">
   <a class="custom-links" href="/">← Back to Home</a>
-</div>
+</div> 

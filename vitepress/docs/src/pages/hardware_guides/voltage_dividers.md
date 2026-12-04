@@ -130,4 +130,4 @@ Need to find the right resistors fast? Try the [DigiKey Voltage Divider Calculat
 
 ---
 
-[← Back to Home](../index.md)
+[← Back to Home](../index.md) 

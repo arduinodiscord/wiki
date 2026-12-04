@@ -76,4 +76,4 @@ const theme = {
 
 const ThemeSettings = {};
 
-export { theme, ThemeSettings };
+export { theme, ThemeSettings }; 

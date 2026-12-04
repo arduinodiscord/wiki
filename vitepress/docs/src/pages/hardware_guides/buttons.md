@@ -82,4 +82,4 @@ If you look at a diagram, a button is represented by a broken line. In the image
 
 ---
 
-[← Back to Home](../index.md)
+[← Back to Home](../index.md) 

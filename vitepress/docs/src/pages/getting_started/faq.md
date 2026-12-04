@@ -189,4 +189,4 @@ Yes. Standard Arduinos can communicate over serial with Python (using `pyserial`
 
 ---
 
-[← Back to Home](../index.md)
+[← Back to Home](../index.md) 

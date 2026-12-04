@@ -1169,4 +1169,4 @@ for a single theme installation.
 
 ---
 
-[← Back to Home](../index.md)
+[← Back to Home](../index.md) 

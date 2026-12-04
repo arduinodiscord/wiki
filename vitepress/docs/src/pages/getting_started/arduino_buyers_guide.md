@@ -64,4 +64,4 @@ Below is a chart of the more common Arduino boards with their key specifications
 
 ---
 
-[← Back to Home](../index.md)
+[← Back to Home](../index.md) 

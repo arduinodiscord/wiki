@@ -17,4 +17,4 @@ const props = defineProps(['options']);
         </ul>
         <p v-else><em>None listed yet.</em></p>
     </div>
-</template>
+</template> 

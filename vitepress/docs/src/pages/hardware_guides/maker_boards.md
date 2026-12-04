@@ -60,4 +60,4 @@ All Arduino MKR boards operate at **3.3V**. Their I/O pins are **not 5V tolerant
 
 ---
 
-[← Back to Home](../index.md)
+[← Back to Home](../index.md) 

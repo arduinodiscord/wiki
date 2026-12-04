@@ -61,4 +61,4 @@ They are **not** designed for circuits needing sustained current because:
 
 ---
 
-[← Back to Home](../index.md)
+[← Back to Home](../index.md) 

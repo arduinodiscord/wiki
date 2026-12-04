@@ -78,4 +78,4 @@ export const contributors: IContributors[] = [
             },
         ]
     },
-]
+] 

@@ -24,4 +24,4 @@ const props = defineProps(['options']);
             </figcaption>
         </figure>
     </div>
-</template>
+</template> 
